@@ -118,6 +118,7 @@ DEFAULTS = {
     "relobby": calc.DEFAULT_RELOBBY,
     "pve_turns": True, "one_bar_penalty": True, "death_energy_waste": True,
     "boss_cm_power": 11670.0, "swap_time": calc.DEFAULT_SWAP,
+    "mega_level": calc.DEFAULT_MEGA_LEVEL,
 }
 
 
@@ -159,6 +160,9 @@ def render_sidebar():
     mb = {"none": T["mb_none"], "diff": T["mb_diff"], "same": T["mb_same"]}
     sb.selectbox(T["mega_boost"], list(mb), format_func=lambda k: mb[k],
                  help=T["mega_boost_help"], key="mega_boost")
+    sb.selectbox(T["mega_level"], list(calc.MEGA_LEVEL_PLUS_MULT),
+                 format_func=lambda n: f"{T['mega_level_names'][n]}(+招 ×{calc.MEGA_LEVEL_PLUS_MULT[n]})",
+                 help=T["mega_level_help"], key="mega_level")
 
     sb.divider()
     sb.checkbox(T["include_mega"], key="include_mega")
@@ -269,7 +273,7 @@ def build_settings() -> calc.Settings:
         relobby=ss["relobby"], team_size=ss["team_size"],
         pve_turns=ss["pve_turns"], one_bar_penalty=ss["one_bar_penalty"],
         death_energy_waste=ss["death_energy_waste"], boss_cm_power=ss["boss_cm_power"],
-        swap_time=ss["swap_time"],
+        swap_time=ss["swap_time"], plus_move_mult=calc.MEGA_LEVEL_PLUS_MULT[ss["mega_level"]],
     )
 
 

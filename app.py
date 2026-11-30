@@ -27,10 +27,11 @@ st.divider()
 st.markdown(
     f"""
 ### 使用說明
-- 左側可切換到 **{T['nav_attackers']}** 與 **{T['nav_pokedex']}**。
+- 左側可切換到 **{T['nav_attackers']}**、**{T['nav_pokedex']}** 與 **寶可夢盒整理**。
 - **{T['nav_attackers']}**:依屬性或整體排名,列出每隻寶可夢最佳招式組合的
   DPS / TDO / **eDPS**;可用側邊欄調整等級、天氣、親密度等設定。
 - **{T['nav_pokedex']}**:搜尋任一寶可夢,檢視其數值與各招式組合表現。
+- **寶可夢盒整理**:以家族為列登錄開圖/異色等帳號狀態、選擇保留策略,產出清理用搜尋碼。
 - 資料來源為公開的 **PokeMiners GameMaster**,已打包為本地快照,可離線使用。
   需更新時執行:`python scripts/build_data.py`。
 

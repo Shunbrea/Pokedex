@@ -13,6 +13,7 @@ python3 -m pip install -r requirements.txt
 
 # 2.(選用)更新資料快照 —— 需連網,會下載最新 GameMaster
 python3 scripts/build_data.py
+python3 scripts/build_box_data.py   # 盒整理頁:家族/標籤/PvP 排名/異色
 
 # 3. 啟動網頁介面
 python3 -m streamlit run app.py
@@ -28,6 +29,16 @@ python3 -m streamlit run app.py
 - **最佳攻擊手**:依屬性(18 種)或整體排名,列出每隻寶可夢最佳招式組合的
   DPS / TDO / eDPS / 陣亡次數 / 擊敗時間;可用側邊欄調整設定。
 - **寶可夢圖鑑**:搜尋/篩選任一寶可夢,檢視數值與各招式組合表現。
+- **寶可夢盒整理**:以「家族」(共用糖果的單位)為列的總表,欄位含屬性、
+  傳說/幻/究極異獸/御三家/地區限定/不可交換標籤、實裝、異色是否開放、Mega 是否開放、
+  **PvE 屬性榜名次**(如「火1」,依側邊欄設定即時計算)與 **PvP 三聯盟名次**(pvpoke)。
+  - 可登錄帳號狀態:開圖、異色、亮晶晶、百分、Mega 解鎖、備註(存 `user_data/box_state.json`,
+    納入版控,也可匯出/匯入 JSON)
+  - 每個家族選處理方式:自動(依排名)/全部保留/全部清除/保留 3★ 以上/保留 PvE IV/
+    保留 PvP IV/兩者/自訂 IV;IV 樣板(攻防血星條範圍)可調
+  - 產出清理搜尋碼:「普通清除」「糖果加倍清除」兩組保護項設定,每種處理方式各一串
+    (GO 搜尋為 AND-of-OR,不同家族不同條件無法合併成一串);關鍵字繁中/英文可切換,
+    繁中字串取自官方繁中文字檔
 
 側邊欄設定:等級、天氣加成、親密度、隊伍加成(Party Power)、盟友 Mega 加成、
 隊伍人數、Tier 分級方式,以及是否納入 超級進化 / 暗影 / 傳承招式 / **未實裝寶可夢**、
@@ -57,9 +68,12 @@ pokecalc/               計算核心(與 UI 分離)
   ├─ calc.py            傷害 / DPS / TDO / eDPS / Tier 公式
   ├─ rankings.py        枚舉招式組合並排序
   ├─ typechart.py       屬性相剋表
+  ├─ box.py             盒整理:家族、策略、搜尋碼產生
   ├─ cpm.py             等級係數表
   └─ loader.py          讀取快照 + 繁中名稱查詢
 scripts/build_data.py   下載並產出 data/*.json 快照
+scripts/build_box_data.py  產出 data/box.json(家族/標籤/PvP/異色)
+user_data/              盒整理的帳號狀態(納入版控)
 data/                   本地資料快照(打包於 repo)
 ```
 
@@ -101,6 +115,9 @@ data/                   本地資料快照(打包於 repo)
 - 遊戲資料:[PokeMiners/game_masters](https://github.com/PokeMiners/game_masters)、
   繁中文字:[PokeMiners/pogo_assets](https://github.com/PokeMiners/pogo_assets)
 - released/暗影旗標與 GO 風格圖示:[mgrann03/pokemon-resources](https://github.com/mgrann03/pokemon-resources)
+- 進化家族、標籤、PvP 排名:[pvpoke/pvpoke](https://github.com/pvpoke/pvpoke);
+  異色開放清單:[pogoapi.net](https://pogoapi.net/)(可能落後,可在 `data/overrides.json`
+  加 `"shiny": {"圖鑑編號": true}` 修正)
 - 下載已內建**多鏡像輪替與重試退避**(raw.githubusercontent → jsDelivr → GitHub API),
   避免 429 限流;更新失敗時自動保留舊快照。
 - 本專案為自建程式碼,未複製 dittobase 或其他專案的原始碼。

@@ -1,0 +1,2406 @@
+{
+ "settings": {
+  "lang": "zh",
+  "pve_top": 10,
+  "pvp_top": 20,
+  "pvp_leagues": [
+   "great",
+   "ultra",
+   "master"
+  ],
+  "pve_ignore_shadow": false,
+  "pvp_ignore_shadow": false,
+  "auto_protect_legend": true,
+  "auto_fallback": "clear",
+  "skip_unregistered": true,
+  "patterns": {
+   "pve": {
+    "atk": [
+     4,
+     4
+    ],
+    "def": [
+     4,
+     4
+    ],
+    "hp": [
+     4,
+     4
+    ]
+   },
+   "pvp": {
+    "atk": [
+     0,
+     1
+    ],
+    "def": [
+     3,
+     4
+    ],
+    "hp": [
+     3,
+     4
+    ]
+   },
+   "custom": {
+    "atk": [
+     4,
+     4
+    ],
+    "def": [
+     3,
+     4
+    ],
+    "hp": [
+     3,
+     4
+    ]
+   }
+  },
+  "profiles": {
+   "normal": {
+    "name": "普通清除",
+    "protect": [
+     "shiny",
+     "lucky",
+     "legendary",
+     "mythical",
+     "ultrabeast",
+     "hundo",
+     "costume",
+     "shadow",
+     "purified",
+     "background",
+     "dynamax",
+     "gigantamax",
+     "xxl",
+     "xxs",
+     "hypertrained",
+     "evolvenew",
+     "today"
+    ]
+   },
+   "double": {
+    "name": "糖果加倍清除",
+    "protect": [
+     "shiny",
+     "lucky",
+     "legendary",
+     "mythical",
+     "ultrabeast",
+     "hundo",
+     "costume",
+     "background",
+     "gigantamax",
+     "hypertrained"
+    ]
+   }
+  }
+ },
+ "families": {
+  "FAMILY_BULBASAUR": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CHARMANDER": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SQUIRTLE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CATERPIE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_WEEDLE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PIDGEY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_RATTATA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SPEAROW": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_EKANS": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SANDSHREW": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_NIDORAN_FEMALE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_NIDORAN_MALE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_VULPIX": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_ZUBAT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_ODDISH": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PARAS": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_VENONAT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_DIGLETT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MEOWTH": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PSYDUCK": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MANKEY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_GROWLITHE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_POLIWAG": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_ABRA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MACHOP": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_BELLSPROUT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TENTACOOL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_GEODUDE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PONYTA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SLOWPOKE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MAGNEMITE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_FARFETCHD": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_DODUO": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SEEL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_GRIMER": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SHELLDER": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_GASTLY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_ONIX": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_DROWZEE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_KRABBY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_VOLTORB": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_EXEGGCUTE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CUBONE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_LICKITUNG": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_KOFFING": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_RHYHORN": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TANGELA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_115": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_HORSEA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_GOLDEEN": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_STARYU": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SCYTHER": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_127": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MAGIKARP": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_131": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_132": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_EEVEE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PORYGON": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_OMANYTE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_KABUTO": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_142": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_144": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_145": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_146": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_DRATINI": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_150": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_151": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PIKACHU": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CLEFAIRY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_JIGGLYPUFF": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TYROGUE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_JYNX": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_ELECTABUZZ": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MAGMAR": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MR_MIME": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CHANSEY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SNORLAX": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CHIKORITA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CYNDAQUIL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TOTODILE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SENTRET": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_HOOTHOOT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_LEDYBA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SPINARAK": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CHINCHOU": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TOGEPI": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_NATU": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MAREEP": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_HOPPIP": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SUNKERN": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_WOOPER": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MURKROW": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MISDREAVUS": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_201": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_GIRAFARIG": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PINECO": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_DUNSPARCE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SNUBBULL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_QWILFISH": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_213": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SNEASEL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TEDDIURSA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SLUGMA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SWINUB": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_222": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_REMORAID": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_225": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_227": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_HOUNDOUR": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PHANPY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_STANTLER": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_235": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_241": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_243": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_244": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_245": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_LARVITAR": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_249": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_250": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_251": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MARILL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_WOBBUFFET": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SUDOWOODO": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MANTINE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TREECKO": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TORCHIC": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MUDKIP": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_POOCHYENA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_ZIGZAGOON": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_WURMPLE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_LOTAD": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SEEDOT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TAILLOW": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_WINGULL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_RALTS": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SURSKIT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SHROOMISH": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SLAKOTH": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_NINCADA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_WHISMUR": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MAKUHITA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_NOSEPASS": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SKITTY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_302": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_303": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_ARON": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MEDITITE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_ELECTRIKE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_311": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_312": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_313": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_GULPIN": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CARVANHA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_WAILMER": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_NUMEL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SPOINK": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_327": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TRAPINCH": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CACNEA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SWABLU": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_335": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_336": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_337": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_338": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_BARBOACH": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CORPHISH": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_BALTOY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_LILEEP": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_ANORITH": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_FEEBAS": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_351": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_352": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SHUPPET": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_DUSKULL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_357": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_359": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SNORUNT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SPHEAL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CLAMPERL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_369": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_370": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_BAGON": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_BELDUM": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_377": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_378": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_379": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_380": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_381": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_382": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_383": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_384": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_385": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_386": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_ROSELIA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CHIMECHO": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TURTWIG": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CHIMCHAR": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PIPLUP": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_STARLY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_BIDOOF": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_KRICKETOT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CRANIDOS": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SHIELDON": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_417": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_BUIZEL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CHERUBI": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SHELLOS": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_423": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_DRIFLOON": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_BUNEARY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_GLAMEOW": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_STUNKY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_BRONZOR": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_442": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_GIBLE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_LUCARIO": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_HIPPOPOTAS": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SKORUPI": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_CROAGUNK": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_FINNEON": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SNOVER": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_479": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_480": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_483": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_484": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_485": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_487": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_488": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_491": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_492": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_494": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SNIVY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TEPIG": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PATRAT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_OSHAWOTT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_LILLIPUP": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PURRLOIN": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PANSAGE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_MUNNA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PIDOVE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_BLITZLE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_ROGGENROLA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_WOOBAT": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_DRILBUR": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "DEX_531": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TIMBURR": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_TYMPOLE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SEWADDLE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_COTTONEE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_DARUMAKA": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_BASCULIN": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_PETILIL": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SANDILE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_VENIPEDE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_DWEBBLE": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  },
+  "FAMILY_SCRAGGY": {
+   "registered": true,
+   "shiny": false,
+   "lucky": false,
+   "hundo": false,
+   "mega": false,
+   "strategy": "auto",
+   "note": ""
+  }
+ }
+}

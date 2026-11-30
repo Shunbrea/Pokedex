@@ -143,7 +143,12 @@ def fetch_src_version():
 # ---------------------------------------------------------------- 招式
 
 def move_id(name, is_fast):
-    """英文招式名 → GM 風格 move id(快招加 _FAST 後綴)。"""
+    """英文招式名 → GM 風格 move id(快招加 _FAST 後綴)。
+
+    Mega 專屬強化招(如 "Surf+")→ SURF_PLUS,避免與一般招式撞 id(對齊 pvpoke)。
+    """
+    if name.endswith("+"):
+        return move_id(name[:-1].strip(), is_fast) + "_PLUS"
     mid = MOVE_ID_OVERRIDES.get(name)
     if mid is None:
         s = name.replace("'", "").replace("’", "")
@@ -281,13 +286,17 @@ def build_pokemon(pkm, name2id_fast, name2id_charged, sprite_files):
             continue
 
         bad = dangling(e.get("fm"), name2id_fast) + dangling(e.get("cm"), name2id_charged) \
-            + dangling(e.get("elite_fm"), name2id_fast) + dangling(e.get("elite_cm"), name2id_charged)
+            + dangling(e.get("elite_fm"), name2id_fast) + dangling(e.get("elite_cm"), name2id_charged) \
+            + dangling(e.get("temp_cm"), name2id_charged)
         if bad:
             missing += len(bad)
         fast = sorted({name2id_fast[n] for n in e.get("fm") or [] if n in name2id_fast})
         charged = sorted({name2id_charged[n] for n in e.get("cm") or [] if n in name2id_charged})
         ef = sorted({name2id_fast[n] for n in e.get("elite_fm") or [] if n in name2id_fast})
         ec = sorted({name2id_charged[n] for n in e.get("elite_cm") or [] if n in name2id_charged})
+        # Mega 專屬強化招(temp_cm,如「衝浪+」):超級進化後必定可用 → 併入一般充能招
+        tc = sorted({name2id_charged[n] for n in e.get("temp_cm") or [] if n in name2id_charged})
+        charged = sorted(set(charged) | set(tc))
         if not fast or not charged:
             continue
 
@@ -307,7 +316,7 @@ def build_pokemon(pkm, name2id_fast, name2id_charged, sprite_files):
             "name_en": en_name(pid, label), "form": label, "types": types,
             "base": {"atk": st["baseAttack"], "def": st["baseDefense"], "sta": st["baseStamina"]},
             "fast": fast, "charged": charged,
-            "elite_fast": ef, "elite_charged": ec,
+            "elite_fast": ef, "elite_charged": ec, "temp_charged": tc,
             "is_mega": is_mega, "is_shadow": False,
             "can_shadow": bool(e.get("shadow")) and not is_mega,
             "released": bool(e.get("released")),
@@ -349,6 +358,10 @@ def build_names(pokemon, move_num):
         key = f"move_name_{num:04d}"
         if key in kv:
             zh["move"][mid] = kv[key]
+    # 強化招查無繁中時:本招繁中名 + 「+」
+    for mid in move_num:
+        if mid.endswith("_PLUS") and mid not in zh["move"] and mid[:-5] in zh["move"]:
+            zh["move"][mid] = zh["move"][mid[:-5]] + "+"
     return zh
 
 

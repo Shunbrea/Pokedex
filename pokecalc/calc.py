@@ -38,6 +38,12 @@ DEFAULT_DMG_BONUS = 0.5
 DEFAULT_RELOBBY = 10.0
 DEFAULT_TEAM = 6
 DEFAULT_SWAP = 0.6   # 每次陣亡的換手延遲(秒);全隊滅團才付重進成本
+# Mega 專屬強化招(衝浪+、爆裂拳+…,move id 以 _PLUS 結尾)的威力倍率,依 Mega 等級:
+# 1 基本 ×1.0、2 高 ×1.1、3 最大 ×1.2、4 超級最大(Super Max)×1.3;不能用於道館。
+# 預設 4 與 dittobase 一致(已對照四組招式組合 DPS 完全吻合)
+MEGA_LEVEL_PLUS_MULT = {1: 1.0, 2: 1.1, 3: 1.2, 4: 1.3}
+DEFAULT_MEGA_LEVEL = 4
+DEFAULT_PLUS_MULT = MEGA_LEVEL_PLUS_MULT[DEFAULT_MEGA_LEVEL]
 
 # Tier 門檻 —— absolute 法(對全域尺度 eDPS;分屬性榜先 ÷效果絕佳倍率映回全域)
 # 依本模型整體榜 eDPS 分佈校正,產生 SSSSS→C 的合理分佈
@@ -82,6 +88,7 @@ class Settings:
     relobby: float = DEFAULT_RELOBBY
     team_size: int = DEFAULT_TEAM
     swap_time: float = DEFAULT_SWAP
+    plus_move_mult: float = DEFAULT_PLUS_MULT
 
 
 def cp(mon, level, iv_atk=15, iv_def=15, iv_sta=15):
@@ -119,7 +126,9 @@ def _move_damage(move, atk, mon_types, s, boost_type):
     else:
         eff = s.type_se_mult if (boost_type and move["type"] == boost_type) else 1.0
     weather = s.weather_mult if s.weather else 1.0
-    return s.dmg_coeff * move["power"] * (atk / s.def_boss) * stab * eff * weather + s.dmg_bonus
+    plus = s.plus_move_mult if move.get("id", "").endswith("_PLUS") else 1.0
+    return (s.dmg_coeff * move["power"] * (atk / s.def_boss) * stab * eff * weather * plus
+            + s.dmg_bonus)
 
 
 def _party_boost(party_size, f_to_c_ratio):

@@ -32,6 +32,7 @@ def overrides():
         _cache["overrides"] = {
             "add_moves": data.get("add_moves", {}),
             "released": data.get("released", {}),
+            "shiny": data.get("shiny", {}),  # {dex 字串: bool} 修正異色是否已開放
         }
     return _cache["overrides"]
 
@@ -92,6 +93,7 @@ def set_released_override(uid: str, released: bool):
         f.write("\n")
     _cache.pop("overrides", None)
     _cache.pop("pokemon", None)
+    _cache.pop("box_families", None)  # 盒整理頁的家族快取依賴 released
 
 
 def moves():
@@ -136,7 +138,9 @@ def zh_move(move_id):
 
 def en_move(move_id):
     """招式英文名(由招式 id 推得,如 FIRE_SPIN_FAST → Fire Spin)。"""
-    return move_id.replace("_FAST", "").replace("_", " ").title()
+    plus = move_id.endswith("_PLUS")
+    base = move_id[:-5] if plus else move_id
+    return base.replace("_FAST", "").replace("_", " ").title() + ("+" if plus else "")
 
 
 # GO 風格圖示(pokemon-resources,經 jsDelivr CDN,含各形態)
