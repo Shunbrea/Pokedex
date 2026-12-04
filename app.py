@@ -2,11 +2,14 @@
 
 import streamlit as st
 
+import auth_gate
+
 from i18n import T
 from pokecalc import loader
 import ui_common
 
 st.set_page_config(page_title=T["app_title"], page_icon="⚔️", layout="wide")
+auth_gate.require_login()  # 必須緊接 set_page_config:未登入不執行任何頁面內容
 
 st.title("⚔️ " + T["app_title"])
 st.caption(T["app_subtitle"])

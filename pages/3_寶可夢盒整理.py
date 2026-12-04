@@ -11,12 +11,15 @@ import json
 import pandas as pd
 import streamlit as st
 
+import auth_gate
+
 from i18n import type_zh
 from pokecalc import box
 from pokecalc.typechart import TYPES
 import ui_common
 
 st.set_page_config(page_title="寶可夢盒整理", page_icon="🧹", layout="wide")
+auth_gate.require_login()  # 必須緊接 set_page_config:未登入不執行任何頁面內容
 st.title("🧹 寶可夢盒整理")
 
 if not ui_common.data_available() or not box.data_available():

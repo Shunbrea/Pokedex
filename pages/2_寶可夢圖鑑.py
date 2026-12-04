@@ -10,12 +10,15 @@ import html as _html
 
 import streamlit as st
 
+import auth_gate
+
 from i18n import T, TYPE_COLORS, TYPE_WEATHER, type_zh, types_zh
 from pokecalc import calc, loader
 from pokecalc.typechart import TYPES, defense_profile
 import ui_common
 
 st.set_page_config(page_title=T["nav_pokedex"], page_icon="📘", layout="wide")
+auth_gate.require_login()  # 必須緊接 set_page_config:未登入不執行任何頁面內容
 st.title("📘 " + T["pokedex_title"])
 
 if not ui_common.data_available():

@@ -3,3 +3,7 @@ __pycache__/
 .streamlit/secrets.toml
 .venv/
 venv/
+
+# 安全性:憑證私鑰、登入紀錄
+certs/
+logs/

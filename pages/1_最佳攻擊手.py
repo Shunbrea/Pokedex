@@ -9,11 +9,14 @@ import html as _html
 
 import streamlit as st
 
+import auth_gate
+
 from i18n import T, TIER_COLORS, TYPE_COLORS, type_zh
 from pokecalc.typechart import TYPES
 import ui_common
 
 st.set_page_config(page_title=T["nav_attackers"], page_icon="⚔️", layout="wide")
+auth_gate.require_login()  # 必須緊接 set_page_config:未登入不執行任何頁面內容
 st.title("⚔️ " + T["attackers_title"])
 
 if not ui_common.data_available():

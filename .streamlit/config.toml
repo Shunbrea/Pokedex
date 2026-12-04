@@ -1,0 +1,29 @@
+# 對外開放用的強化設定。說明見 SECURITY.md。
+
+[server]
+# 只聽 IPv4。若路由器對 IPv6 不設防,聽 IPv6 會讓服務在沒開埠的情況下直接暴露。
+address = "0.0.0.0"
+port = 8501
+# 全程 HTTPS:密碼與資料在網路上加密傳輸(憑證由 scripts/make_certs.py 產生)
+sslCertFile = "certs/server.crt"
+sslKeyFile = "certs/server.key"
+headless = true
+# 對外服務不需要熱重載;避免監看檔案系統
+runOnSave = false
+fileWatcherType = "none"
+enableCORS = true
+enableXsrfProtection = true
+enableStaticServing = false
+# 唯一的上傳功能是匯入 box_state.json(約 100 KB),5 MB 綽綽有餘
+maxUploadSize = 5
+# 手機切到背景、斷線 10 分鐘內回來不必重新登入
+disconnectedSessionTTL = 600
+
+[client]
+# 不把程式錯誤的堆疊與原始碼片段顯示給瀏覽器
+showErrorDetails = "none"
+# 隱藏開發者選單(重新執行、清除快取、部署…)
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
